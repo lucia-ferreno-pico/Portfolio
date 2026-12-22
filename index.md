@@ -13,7 +13,7 @@ title: Home
       <p class="subtitle">Analista de datos junior enfocada en BI y analítica aplicada.</p>
 
     <p>
-  Estás entrando en mi portfolio, aquí reúno una selección de proyectos (SQL, Power BI, Python y R) que representan el tipo de trabajo que disfruto y que quiero aportar a un equipo.
+  Estás entrando en mi portfolio, aquí reúno una selección de proyectos de SQL, Power BI, Python, R y AWS (SageMaker) que representan el tipo de trabajo que disfruto y que quiero aportar a un equipo.
 </p>
 
 <p>
