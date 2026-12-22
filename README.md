@@ -4,7 +4,7 @@ Este repositorio contiene mi sitio web personal en GitHub Pages:
 https://lucia-ferreno-pico.github.io/Portfolio/
 
 Incluye:
-- Proyectos (SQL, R, Python, Power BI)
+- Proyectos de SQL, R, Python, Power BI y AWS (SageMaker)
 - Currículum en PDF y certificaciones
 - Página About / Sobre mí
 
