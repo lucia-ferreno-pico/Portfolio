@@ -51,6 +51,15 @@
   order: 2
   tags: ["Clustering", "K-Means", "Segmentación", "Recomendaciones"]
 
+- category: "Python"
+  title: "Predicción del precio de viviendas con NLP"
+  desc: "Precio estimado a partir del texto del anuncio con TF-IDF, Word2Vec + CNN y BETO (mejor R²: 0,49)."
+  href: "/02_python/nlp_precios_viviendas/"
+  repo: "https://github.com/lucia-ferreno-pico/Portfolio/tree/main/02_python/nlp_precios_viviendas"
+  image: "/assets/img/projects/python.png"
+  order: 3
+  tags: ["NLP", "TF-IDF", "Word2Vec", "CNN", "Transformers"]
+
 - category: "R"
   title: "Proyecto transversal — AdventureWorks"
   desc: "Exploratorio: facturación por país, tendencias, precios por color y perfil de compradores."
