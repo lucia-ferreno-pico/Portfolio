@@ -19,7 +19,7 @@ permalink: /projects/
       
     </p>
 
-    {% assign cats = "Power BI,SQL,Python,R" | split: "," %}
+    {% assign cats = "Power BI,SQL,Python,R,AWS" | split: "," %}
     <div class="projects-tabs" role="tablist" aria-label="Categorías de proyectos">
       <button class="tab is-active" type="button" data-filter="all" role="tab" aria-selected="true">Todos</button>
       {% for c in cats %}
@@ -45,6 +45,8 @@ permalink: /projects/
             {% assign tech_img = "/assets/img/projects/python.png" %}
           {% elsif p.category == "R" %}
             {% assign tech_img = "/assets/img/projects/rstudio.png" %}
+          {% elsif p.category == "AWS" %}
+            {% assign tech_img = "/assets/img/projects/aws.png" %}
           {% endif %}
         {% endif %}
 
