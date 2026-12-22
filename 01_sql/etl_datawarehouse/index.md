@@ -11,9 +11,6 @@ permalink: /01_sql/etl_datawarehouse/
   </div>
 
   <p class="subtitle" style="max-width: 70ch;">
-
-
-    <p class="subtitle" style="max-width: 70ch;">
     Construcción de un <b>datawarehouse</b> a partir de AdventureWorks: creación de <b>dimensiones</b>,
     <b>tabla de hechos</b>, <b>vistas</b> para carga y un <b>modelo estrella</b> listo para explotación analítica.
   </p>

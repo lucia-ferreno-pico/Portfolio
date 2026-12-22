@@ -11,9 +11,6 @@ permalink: /03_r/temporalidad_ventas/
   </div>
 
   <p class="subtitle" style="max-width: 70ch;">
-   
-
-  <p class="subtitle" style="max-width: 70ch;">
     Análisis de la <b>temporalidad de las ventas</b> a nivel provincial y nacional,
     estudiando patrones por <b>día de la semana</b>, <b>mes</b> y <b>tipo de día(laborable, fin de semana o  festivo)</b>,
     y desarrollo de modelos de <b>predicción temporal</b> mediante <b>ARIMA y ETS</b>.
