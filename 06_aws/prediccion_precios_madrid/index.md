@@ -57,11 +57,21 @@ Construir una herramienta de apoyo a la valoración inmobiliaria que permita:
 
 El modelo se desplegó en un **endpoint de SageMaker** que funciona como una "máquina de predicción": se introducen las características de una vivienda y devuelve al momento su precio estimado, sin volver a entrenar el modelo.
 
-![Prueba del endpoint: predicción del precio de una vivienda en Centro]({{ '/06_aws/prediccion_precios_madrid/screenshots/05_prediccion_tiempo_real.png' | relative_url }}){: style="max-width: 100%; height: auto;"}
+Se ha consultado la misma vivienda en tres zonas: 60 m², 3 habitaciones, exterior, en primera planta y con ascensor.
 
-En la captura se consulta una vivienda en **Centro** de 60 m² y 3 habitaciones, exterior, en primera planta y con ascensor. El modelo estima **469.877 €** en **388 ms**. La barra gris es la consulta anterior, la misma vivienda en **Barrio de Salamanca**, con **650.728 €**.
+### Barrio de Salamanca: 650.728 €
+![Predicción del endpoint para una vivienda en Barrio de Salamanca]({{ '/06_aws/prediccion_precios_madrid/screenshots/05_prediccion_barrio_salamanca.png' | relative_url }}){: style="max-width: 100%; height: auto;"}
 
-Al repetir la prueba cambiando solo la zona se ve cuánto pesa la ubicación:
+### Centro: 469.877 €
+![Predicción del endpoint para una vivienda en Centro]({{ '/06_aws/prediccion_precios_madrid/screenshots/06_prediccion_centro.png' | relative_url }}){: style="max-width: 100%; height: auto;"}
+
+La barra morada es la predicción nueva y la gris, la consulta anterior (Barrio de Salamanca).
+
+### Carabanchel: 280.360 €
+![Predicción del endpoint para una vivienda en Carabanchel]({{ '/06_aws/prediccion_precios_madrid/screenshots/07_prediccion_carabanchel.png' | relative_url }}){: style="max-width: 100%; height: auto;"}
+
+### Comparación
+Al cambiar solo la zona se ve cuánto pesa la ubicación:
 
 | Zona | Precio estimado | Tiempo de respuesta |
 |---|---|---|
