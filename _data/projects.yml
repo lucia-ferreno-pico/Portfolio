@@ -43,6 +43,15 @@
   tags: ["EDA", "Regresión", "Feature Engineering", "Evaluación"]
 
 - category: "Python"
+  title: "Análisis y predicción de alquileres en Madrid"
+  desc: "Limpieza, EDA y modelos de regresión y clasificación sobre 9.229 anuncios de alquiler (KNN: error medio de 423 €/mes)."
+  href: "/02_python/alquileres_madrid/"
+  repo: "https://github.com/lucia-ferreno-pico/Portfolio/tree/main/02_python/alquileres_madrid"
+  image: "/assets/img/projects/python.png"
+  order: 4
+  tags: ["EDA", "Limpieza de datos", "Regresión", "Clasificación", "scikit-learn"]
+
+- category: "Python"
   title: "CRM (AdventureWorks)"
   desc: "Visión 360 y segmentación de clientes con K-Means (Elbow + Silhouette)."
   href: "/05_crm/adventureworks_clientes/"
