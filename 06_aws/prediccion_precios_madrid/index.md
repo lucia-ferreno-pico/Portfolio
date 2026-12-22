@@ -50,7 +50,26 @@ Construir una herramienta de apoyo a la valoración inmobiliaria que permita:
 | RMSE | ~554.000 € | **435.672 €** |
 
 - El modelo final mejora la línea base en todas las métricas y explica el **85,6 % de la variabilidad** del precio.
-- Prueba del endpoint (vivienda de 60 m² y 3 habitaciones): **Barrio de Salamanca 650.728 €**, **Centro 469.877 €**, **Carabanchel 280.360 €**.
+
+---
+
+## Predicción en tiempo real
+
+El modelo se desplegó en un **endpoint de SageMaker** que funciona como una "máquina de predicción": se introducen las características de una vivienda y devuelve al momento su precio estimado, sin volver a entrenar el modelo.
+
+![Prueba del endpoint: predicción del precio de una vivienda en Centro]({{ '/06_aws/prediccion_precios_madrid/screenshots/05_prediccion_tiempo_real.png' | relative_url }}){: style="max-width: 100%; height: auto;"}
+
+En la captura se consulta una vivienda en **Centro** de 60 m² y 3 habitaciones, exterior, en primera planta y con ascensor. El modelo estima **469.877 €** en **388 ms**. La barra gris es la consulta anterior, la misma vivienda en **Barrio de Salamanca**, con **650.728 €**.
+
+Al repetir la prueba cambiando solo la zona se ve cuánto pesa la ubicación:
+
+| Zona | Precio estimado | Tiempo de respuesta |
+|---|---|---|
+| Barrio de Salamanca | **650.728 €** | 595 ms |
+| Centro | **469.877 €** | 388 ms |
+| Carabanchel | **280.360 €** | 350 ms |
+
+La misma vivienda se estima en más del doble en Barrio de Salamanca que en Carabanchel.
 
 ---
 
@@ -79,6 +98,7 @@ El modelo tiende a **sobreestimar en las zonas más asequibles** e **infraestima
 ---
 
 ## Entregables
+- [Memoria del proyecto (PDF)]({{ '/06_aws/prediccion_precios_madrid/Proyecto_Hito4_Lucia_Ferreno_Pico.pdf' | relative_url }})
 - [Notebook — Notebook_Modelo_SageMaker_Autopilot.ipynb (GitHub)](https://github.com/lucia-ferreno-pico/Portfolio/blob/main/06_aws/prediccion_precios_madrid/Notebook_Modelo_SageMaker_Autopilot.ipynb)
 - [Ver notebook en nbviewer](https://nbviewer.org/github/lucia-ferreno-pico/Portfolio/blob/main/06_aws/prediccion_precios_madrid/Notebook_Modelo_SageMaker_Autopilot.ipynb)
 - [Flujo de preparación de datos — data_wrangler_flow.py (GitHub)](https://github.com/lucia-ferreno-pico/Portfolio/blob/main/06_aws/prediccion_precios_madrid/data_wrangler_flow.py)
