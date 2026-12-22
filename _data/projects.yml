@@ -67,3 +67,12 @@
   repo: "https://github.com/lucia-ferreno-pico/Portfolio/tree/main/03_r/temporalidad_ventas"
   order: 2
   tags: ["Series temporales", "ARIMA", "ETS", "Forecast", "Visualización", "Data Wrangling"]
+
+- category: "AWS"
+  title: "Predicción del precio de viviendas en Madrid"
+  desc: "Modelo de regresión en AWS SageMaker: EDA con Data Wrangler, AutoML con Canvas (R² 0,86), despliegue en endpoint y monitorización."
+  href: "/06_aws/prediccion_precios_madrid/"
+  repo: "https://github.com/lucia-ferreno-pico/Portfolio/tree/main/06_aws/prediccion_precios_madrid"
+  image: "/assets/img/projects/aws.png"
+  order: 1
+  tags: ["Regresión", "AutoML", "SageMaker", "Despliegue", "MLOps"]
